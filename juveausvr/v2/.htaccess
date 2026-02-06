@@ -1,0 +1,12 @@
+<IfModule mod_rewrite.c>
+Options +FollowSymLinks
+RewriteEngine On
+RewriteBase /api/v2/
+RewriteCond %{REQUEST_FILENAME} !-f
+RewriteCond %{REQUEST_FILENAME} !-d
+RewriteRule ^(.+)$ endpoints/$1.php [QSA,L]
+</IfModule>
+
+<IfModule LiteSpeed>
+RewriteEngine On
+</IfModule>
