@@ -1,0 +1,8 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(find c:/juveau/juveausrv c:/juveau/api/v2/endpoints/jv_* -type f)",
+      "Bash(git -C c:/juveau status --short)"
+    ]
+  }
+}
